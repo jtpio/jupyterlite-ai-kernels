@@ -6,14 +6,18 @@ import type { IRenderMimeRegistry } from '@jupyterlab/rendermime';
 import type { IKernel, IKernelSpecs } from '@jupyterlite/services';
 
 import {
-  AI_AVATAR,
   ToolRegistry,
+  type IAgentSettings,
+  type IToolRegistry
+} from '@jupyter-ai/agent-lite';
+
+import {
+  DEFAULT_PERSONA,
   type IAISettingsModel,
   type IAgentManagerFactory,
   type IProviderConfig,
-  type IProviderRegistry,
-  type IToolRegistry
-} from '@jupyternaut/agent';
+  type IProviderRegistry
+} from '@jupyter-ai/jupyternaut-lite';
 
 import { AIKernel } from './ai-kernel';
 import { createDisplayDataTool, DISPLAY_DATA_TOOL_NAME } from './tools';
@@ -51,6 +55,11 @@ export interface IAIKernelManagerOptions {
    * The render MIME registry, used to get available MIME types.
    */
   renderMimeRegistry?: IRenderMimeRegistry;
+
+  /**
+   * The agent settings, which list the commands that need approval.
+   */
+  agentSettings?: IAgentSettings;
 }
 
 /**
@@ -64,6 +73,7 @@ export class AIKernelManager {
     this._providerRegistry = options.providerRegistry;
     this._toolRegistry = options.toolRegistry;
     this._renderMimeRegistry = options.renderMimeRegistry;
+    this._agentSettings = options.agentSettings;
 
     this._registerKernelsForProviders();
     this._settingsModel.stateChanged.connect(this._onSettingsChanged, this);
@@ -109,8 +119,8 @@ export class AIKernelManager {
         language: 'markdown',
         argv: [],
         resources: {
-          'logo-32x32': AI_AVATAR,
-          'logo-64x64': AI_AVATAR
+          'logo-32x32': DEFAULT_PERSONA.avatar_url ?? '',
+          'logo-64x64': DEFAULT_PERSONA.avatar_url ?? ''
         }
       },
       create: async (options: IKernel.IOptions): Promise<IKernel> => {
@@ -119,7 +129,8 @@ export class AIKernelManager {
           providerRegistry: this._providerRegistry,
           toolRegistry: this._createKernelToolRegistry(),
           activeProvider: provider.id,
-          renderMimeRegistry: this._renderMimeRegistry
+          renderMimeRegistry: this._renderMimeRegistry,
+          agentSettings: this._agentSettings
         });
 
         return new AIKernel({
@@ -169,5 +180,6 @@ export class AIKernelManager {
   private _providerRegistry?: IProviderRegistry;
   private _toolRegistry?: IToolRegistry;
   private _renderMimeRegistry?: IRenderMimeRegistry;
+  private _agentSettings?: IAgentSettings;
   private _registeredKernelSignatures = new Map<string, string>();
 }

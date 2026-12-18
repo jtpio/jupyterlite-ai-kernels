@@ -5,10 +5,10 @@
  * Tools for the AI kernel.
  *
  * NOTE: These tools are implemented here for now but may be upstreamed
- * to @jupyternaut/agent in the future to be available to all AI agents.
+ * to @jupyter-ai/agent-lite in the future to be available to all AI agents.
  */
 
-import type { ITool } from '@jupyternaut/agent';
+import type { ITool } from '@jupyter-ai/agent-lite';
 
 /**
  * The name of the display_data tool.
@@ -38,9 +38,10 @@ export function createDisplayDataTool(
 
   return {
     description: `Display rich data using JupyterLab's MIME renderers. You can provide either: (1) a single payload with "mime_type" + "data", or (2) a full Jupyter MIME bundle in "data" (mapping MIME types to values). Supports standard types like application/json, text/html, text/latex, image/png, and custom application/vnd.* types. ${mimeTypesList}`,
-    // A plain Standard Schema: the agent bundles its own zod, which fails on
-    // schemas built with another zod version.
+    // A plain Standard Schema with a `jsonSchema` field: the agent bundles its
+    // own zod, which fails on schemas built with another zod version.
     inputSchema: {
+      jsonSchema: Private.INPUT_JSON_SCHEMA,
       '~standard': {
         version: 1,
         vendor: 'jupyterlite-ai-kernels',

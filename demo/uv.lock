@@ -566,6 +566,19 @@ wheels = [
 ]
 
 [[package]]
+name = "importlib-metadata"
+version = "10.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "lazy-importer", marker = "python_full_version < '3.15'" },
+    { name = "zipp" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a6/91/0ef39e4ef4407de276289a3759977ac3a8cc546f59c55d725750eae3f41b/importlib_metadata-10.2.0.tar.gz", hash = "sha256:9413a2029fd9ca5669d27f1386071bbfe3c7ebca0545692ec975088241fe1d79", size = 72457, upload-time = "2026-11-09T19:09:10.915Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/7f/61/0c0fae37eb561d8fddb788cbae0f227051628d70d67498a8a116c1f547d7/importlib_metadata-10.2.0-py3-none-any.whl", hash = "sha256:c7a4bf1c7479601f6b8e437cfc14f4f77028ba62a8f34ae95cd93d9774dfba51", size = 34109, upload-time = "2026-11-09T19:09:09.942Z" },
+]
+
+[[package]]
 name = "ipykernel"
 version = "7.4.0"
 source = { registry = "https://pypi.org/simple" }
@@ -717,6 +730,59 @@ wheels = [
 ]
 
 [[package]]
+name = "jupyter-ai-agent-lite"
+version = "0.22.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jupyterlab-ai-commands" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c6/4a/4a2cc2365cb70404cdb80d160938568fd35291a53dc4a9be4e534efdd13d/jupyter_ai_agent_lite-0.22.0.tar.gz", hash = "sha256:90ff703ce05a0a7aab93b0f26f0a4221f1d3009298dd41909fb2285a6d3bf67f", size = 139034, upload-time = "2026-11-23T08:51:55.49Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ed/f9/aa634b6196130a09519e37d534dcb49c3ab34ce7d99a4c885e3ec89ae6c1/jupyter_ai_agent_lite-0.22.0-py3-none-any.whl", hash = "sha256:f73932fb4e9a7521babfc1ba50de8ba93316e45f31aa77e0fab8ff173fdedbc8", size = 285069, upload-time = "2026-11-23T08:51:53.149Z" },
+]
+
+[[package]]
+name = "jupyter-ai-lite"
+version = "0.22.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jupyternaut-lite" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/10/90/f4a437ae015f694f60e1199fa0697fe2075b6acaafafba88253f22c62647/jupyter_ai_lite-0.22.0.tar.gz", hash = "sha256:1c4b343e9dc6a96fc2726a27444fc16195957ff770eb318a37433e5ccad822c7", size = 3886, upload-time = "2026-11-23T08:51:59.786Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f7/f4/e602613fc8638b5440c932ff4c1f68bcfb4ac2e42188f01bf83a96085afc/jupyter_ai_lite-0.22.0-py3-none-any.whl", hash = "sha256:d34fca43c56571cc8daef5541f954efaa934d64454499b4fcf892dccfd35caf5", size = 4276, upload-time = "2026-11-23T08:51:57.768Z" },
+]
+
+[[package]]
+name = "jupyter-ai-persona-manager"
+version = "0.4.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "importlib-metadata" },
+    { name = "jupyter-ai-router" },
+    { name = "jupyter-server" },
+    { name = "jupyterlab-chat" },
+    { name = "pydantic" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/3b/3b/f376651b35d699c0fe3c190180ae837014f090f8b07c9db8596853ee24b1/jupyter_ai_persona_manager-0.4.0.tar.gz", hash = "sha256:a301087bb0349e4519441d08105ed5bf07e6542224a1aceb7abe9ca3257a2b39", size = 419563, upload-time = "2026-11-09T11:13:13.038Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2c/2f/a36faca64f3451a468cf29a451aac13af2cbebd0b4b80bcf2fedbf2183c3/jupyter_ai_persona_manager-0.4.0-py3-none-any.whl", hash = "sha256:a42fe3bcc9f7227023b40e7789bc878b859e4c5d2cda93f64217f8a031c93dab", size = 170750, upload-time = "2026-11-09T11:13:08.909Z" },
+]
+
+[[package]]
+name = "jupyter-ai-router"
+version = "0.1.2"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jupyter-server" },
+    { name = "jupyterlab-chat" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/02/00/635a79eeb607c1dac5bc5a29432febfe235ee2123fc89ee9643771d5cfb8/jupyter_ai_router-0.1.2.tar.gz", hash = "sha256:987c3215a7e8a6d9d06bc6796a1b7c5f8ebc7a61575bb4439ff07b49920f259b", size = 148029, upload-time = "2026-11-20T14:45:17.182Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/59/02/a836c01de68fcb4b02e388d9e37136fe94ba60f0bce8bca5766fe6a5dc61/jupyter_ai_router-0.1.2-py3-none-any.whl", hash = "sha256:42e9d4afd705bf552795c87f16a1ff76e3df0293e7f8af72fc8b9fd3b5cfd37b", size = 31377, upload-time = "2026-11-20T14:45:14.392Z" },
+]
+
+[[package]]
 name = "jupyter-builder"
 version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
@@ -731,11 +797,11 @@ wheels = [
 
 [[package]]
 name = "jupyter-chat-components"
-version = "0.6.0"
+version = "0.7.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/22/89/8c06d99d1dc077843d4620dcc99c5aa5c6cdde487bf73004d5bb18d4391d/jupyter_chat_components-0.6.0.tar.gz", hash = "sha256:894821160bb28ca60e6eddbbaa7427f14ed9b22cb1c9ab9e2de239f99db98727", size = 333695, upload-time = "2026-06-02T07:09:32.2Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/75/35/46256fa30c8f503bddc750a313566bd998ee9531bdacee23ff36dc930aad/jupyter_chat_components-0.7.0.tar.gz", hash = "sha256:b7f64b34d45408eb63eb72f5bf1646e329c6d837f547eab4f18b9a54df7a89b6", size = 318972, upload-time = "2026-10-01T13:26:21.541Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/50/20/f865d6b61a47be77c0c1be1917945a0f376ba60a75d4a50f5b4e46b5a3d8/jupyter_chat_components-0.6.0-py3-none-any.whl", hash = "sha256:2e5993e03ab082c2c81d3590e52b0eeccba3deb3c01b1808728e18c385385c65", size = 33945, upload-time = "2026-06-02T07:09:30.521Z" },
+    { url = "https://files.pythonhosted.org/packages/08/72/0fb3317d1b32b88a2832788de35230740fd2ec5ece33a8881737eb093d6c/jupyter_chat_components-0.7.0-py3-none-any.whl", hash = "sha256:c6c4837c9482780dc0d6d1156c42b5d21a5898856dac326adba034b23da4bb4b", size = 35180, upload-time = "2026-10-01T13:26:19.476Z" },
 ]
 
 [[package]]
@@ -868,6 +934,19 @@ wheels = [
 ]
 
 [[package]]
+name = "jupyter-ydoc"
+version = "4.2.1"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio" },
+    { name = "pycrdt" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/87/1b/aa6a2ce4c70043f37a5752e4043db9bb1a589dab618d719397da45d4425a/jupyter_ydoc-4.2.1.tar.gz", hash = "sha256:a4ae661e845e7d5acb99c4c8c650568483e9386123c23fe5deb538fa605664bd", size = 969115, upload-time = "2026-11-02T14:38:00.485Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/85/0d/0f1562326de73e688b59f41dee02b02a40bd9867b8bfee4caa863db2e538/jupyter_ydoc-4.2.1-py3-none-any.whl", hash = "sha256:bfe59ac76a3576f5e1949d484187d5ce4a576e11abd55cca485afcc49966c74a", size = 15896, upload-time = "2026-11-02T14:37:58.735Z" },
+]
+
+[[package]]
 name = "jupyterlab"
 version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -894,14 +973,14 @@ wheels = [
 
 [[package]]
 name = "jupyterlab-ai-commands"
-version = "0.3.1"
+version = "0.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "jupyterlab-diff" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c9/68/74698aa2c332cef312fbfe109245e8729d45b80961c7ce364e92f16499a5/jupyterlab_ai_commands-0.3.1.tar.gz", hash = "sha256:4a5975d8fa6a9a4da16588ae9f4fa04539592b7a72a97662c27f2a91be2814b7", size = 184413, upload-time = "2026-03-24T14:56:31.9Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c1/28/41ba1b79c77265aac022b762d6ba5b28c899c7ae0bd1ae50472706be331a/jupyterlab_ai_commands-0.4.0.tar.gz", hash = "sha256:077754b7fba5e4325baecbd140a2c28824efd9d5f1a2194a2736ae2ecbac02d7", size = 179966, upload-time = "2026-09-02T23:23:25.885Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/a4/4d/de54bbd77c1a49549d19ce00d038ade5c7c4e626515d1d8942d85762f52d/jupyterlab_ai_commands-0.3.1-py3-none-any.whl", hash = "sha256:d084bd3275e40755bfeadd4538d63e15f47225723fa0ce5a03ee28ee5cb866d1", size = 27532, upload-time = "2026-03-24T14:56:30.332Z" },
+    { url = "https://files.pythonhosted.org/packages/67/75/2a6984e6f885090911241e17a98f2122d5bb954fb66401a57230313c74a9/jupyterlab_ai_commands-0.4.0-py3-none-any.whl", hash = "sha256:854a7aa57ae21be26f8f35a154771d762f94540a9877778989984454c3367c68", size = 29246, upload-time = "2026-09-02T23:23:24.373Z" },
 ]
 
 [[package]]
@@ -914,6 +993,21 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/56/9f/cc2c5e2536ad4f101ed13acb85a4913efcb1d7de21ee0081b923b454d31f/jupyterlab_cell_input_footer-0.3.2.tar.gz", hash = "sha256:667a5f9a9ff5875fa042ab0b7c52c4503e47f8c2bed6ea3ee33ea65672f7e4df", size = 183611, upload-time = "2025-09-16T07:48:51.303Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d0/fa/649eea5a8b3a42894e706dff8ad50d0b277ac94414a12056c1dd449f3fe3/jupyterlab_cell_input_footer-0.3.2-py3-none-any.whl", hash = "sha256:2a45fb0942023f402cbb1c2ec0669ca4fbca8d51a1b8cb269d2322d3eaf96201", size = 19791, upload-time = "2025-09-16T07:48:49.427Z" },
+]
+
+[[package]]
+name = "jupyterlab-chat"
+version = "0.26.3"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "jupyter-events" },
+    { name = "jupyter-server" },
+    { name = "jupyter-ydoc" },
+    { name = "pycrdt" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/29/7d/ea2d17a7b37529fc3d86a8a210d049162817e05f3d3a20331e900281e063/jupyterlab_chat-0.26.3.tar.gz", hash = "sha256:cd177eb4b4f21db3c29e0c9105ae61de516f79de49ec5244599b406eafc8aefd", size = 377596, upload-time = "2026-12-11T17:17:52.715Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/13/46/af8f48e5cf628faadfc17c55d75f8bf07489bd2fa5b789936002083da17c/jupyterlab_chat-0.26.3-py3-none-any.whl", hash = "sha256:1570c22fd5fd6ccf6dfb57f74ac020f87e4c900935367afa607954c814327d67", size = 228193, upload-time = "2026-12-11T17:17:50.144Z" },
 ]
 
 [[package]]
@@ -966,21 +1060,6 @@ wheels = [
 ]
 
 [[package]]
-name = "jupyterlite-ai"
-version = "0.20.1"
-source = { registry = "https://pypi.org/simple" }
-dependencies = [
-    { name = "jupyter-chat-components" },
-    { name = "jupyter-secrets-manager" },
-    { name = "jupyterlab-ai-commands" },
-    { name = "jupyternaut-persona" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/63/7f/1d0c620d414eb6cda2ead6c09579c364148bcd3c3bce39712ff4059e297b/jupyterlite_ai-0.20.1.tar.gz", hash = "sha256:9cfa96a31072f155aaa368f7738c718d93b05aa990bbda66567db07c2996a7e1", size = 213230, upload-time = "2026-09-28T13:54:22.467Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/87/f7/e18c90f1ec48417e6d1007d1c80caf8388fe663378f682d91f7508b68a8e/jupyterlite_ai-0.20.1-py3-none-any.whl", hash = "sha256:7515feedc4dc75b18122b69b7456e102426303dc4a1cb0d248e8f60457e2d2fb", size = 441926, upload-time = "2026-09-28T13:54:20.691Z" },
-]
-
-[[package]]
 name = "jupyterlite-ai-kernels"
 source = { directory = "../" }
 
@@ -989,7 +1068,7 @@ name = "jupyterlite-ai-kernels-demo"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
-    { name = "jupyterlite-ai" },
+    { name = "jupyter-ai-lite" },
     { name = "jupyterlite-ai-kernels" },
     { name = "jupyterlite-core" },
     { name = "jupyterlite-pyodide-kernel" },
@@ -997,7 +1076,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "jupyterlite-ai", specifier = ">=0.20.1" },
+    { name = "jupyter-ai-lite", specifier = ">=0.22.0" },
     { name = "jupyterlite-ai-kernels", directory = "../" },
     { name = "jupyterlite-core", specifier = ">=0.9.0" },
     { name = "jupyterlite-pyodide-kernel", specifier = ">=0.9.0" },
@@ -1031,18 +1110,21 @@ wheels = [
 ]
 
 [[package]]
-name = "jupyternaut-persona"
-version = "0.20.1"
+name = "jupyternaut-lite"
+version = "0.22.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "jupyter-ai-agent-lite" },
+    { name = "jupyter-ai-persona-manager" },
     { name = "jupyter-chat-components" },
     { name = "jupyter-mcp-manager" },
     { name = "jupyter-secrets-manager" },
     { name = "jupyterlab-ai-commands" },
+    { name = "jupyterlab-chat" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/66/76/9f2b30295ea8e6d28c658e4128a0e6866a8d3b61149aa1717b3601b7847b/jupyternaut_persona-0.20.1.tar.gz", hash = "sha256:275977672ad6e8e5e1afc789c7d2eb85eaf6bfb34cb9addee1cf9125ff6756bf", size = 536020, upload-time = "2026-09-28T13:54:35.393Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/2d/b3/23f8af8b9878e8bcf9d8babcfa02d0ebffcb1a856f22eb3c0c1491dd4565/jupyternaut_lite-0.22.0.tar.gz", hash = "sha256:40c13c20673bfa08f0bc481941086c4af2ccc1f7208f9dadd99656dadd1acc5b", size = 509786, upload-time = "2026-11-23T08:52:04.539Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e3/90/47115e887fb3c8ada928d37020cf353351b6c06e57c50722b78cf3028ecc/jupyternaut_persona-0.20.1-py3-none-any.whl", hash = "sha256:ebb3edca9b6972f63020d9dfb60d9de5d4a61c762bbd12cd5cf0efe30af2cce7", size = 1097941, upload-time = "2026-09-28T13:54:33.085Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/16/cb08f89e01d903df98a1676862b1980ec39dd1b74552aae0dcb77a2c3f95/jupyternaut_lite-0.22.0-py3-none-any.whl", hash = "sha256:729db2741d8907f386cfd905db0eab14928ece23f6d48a2d877003eda02e7ed4", size = 1042310, upload-time = "2026-11-23T08:52:01.755Z" },
 ]
 
 [[package]]
@@ -1052,6 +1134,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/da/34/28fff3ab31ccff1fd4f6c7c7b0ceb2b6968d8ea4950663eadcb5720591a0/lark-1.3.1.tar.gz", hash = "sha256:b426a7a6d6d53189d318f2b6236ab5d6429eaf09259f1ca33eb716eed10d2905", size = 382732, upload-time = "2025-10-27T18:25:56.653Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/82/3d/14ce75ef66813643812f3093ab17e46d3a206942ce7376d31ec2d36229e7/lark-1.3.1-py3-none-any.whl", hash = "sha256:c629b661023a014c37da873b4ff58a817398d12635d3bbb2c5a03be7fe5d1e12", size = 113151, upload-time = "2025-10-27T18:25:54.882Z" },
+]
+
+[[package]]
+name = "lazy-importer"
+version = "0.1.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d9/23/d2c8308466a6831043ac3518e480c2e1a06b21a13e0a8f6542ab29cf592a/lazy_importer-0.1.0.tar.gz", hash = "sha256:b2e296716ce015c0cd80e57b940e52727c5b934b34b8656d5ce06bdd0ee5fbdd", size = 84008, upload-time = "2026-10-20T00:36:58.369Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/0a/28/7ded071d0975dcc6d5d106ffbf7b3ca420f7caa3b8a235fa604b6e37032a/lazy_importer-0.1.0-py3-none-any.whl", hash = "sha256:bd93fab7bef18e842eea02b839410954d37889140dc64ca4d9680aec6880c739", size = 12580, upload-time = "2026-10-20T00:36:57.176Z" },
 ]
 
 [[package]]
@@ -1419,6 +1510,30 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz", hash = "sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6", size = 158785, upload-time = "2026-10-22T13:40:03.56Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl", hash = "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e", size = 62600, upload-time = "2026-10-22T13:40:02.021Z" },
+]
+
+[[package]]
+name = "pycrdt"
+version = "0.14.13"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "anyio" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/46/00/37e2b5f4b58628cfd1766325374ea40d05a3d2070e201a22ff75276368a2/pycrdt-0.14.13.tar.gz", hash = "sha256:cbed47427bf9d6f9dd77763749354a7d991f55581d6b917f2823c03095d55988", size = 108400, upload-time = "2026-11-02T11:08:58.631Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/de/b2/d622455d4fa47c18387bfe4f2fc98ed9307d9a6d0e93ebdce4e373ddec11/pycrdt-0.14.13-cp311-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl", hash = "sha256:a02eed7ee35d79c836251129fe8179ca7ed5b37c9c3a3e2a734d92d64c877027", size = 2009447, upload-time = "2026-11-02T11:08:37.947Z" },
+    { url = "https://files.pythonhosted.org/packages/fd/33/7206ecc6b4ff4fedaba3b48bae3fe18fd7314d2f9ad0890cc8fa86eef484/pycrdt-0.14.13-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:56cbd1091266e9a716f9169c56ca02a93d611c100be88fe39684e63570bfb5e5", size = 1109311, upload-time = "2026-11-02T11:08:40.185Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/f3/a961f2157b8f482e69c39398a72f436fe9e4f4628d4c6d465778ac47af78/pycrdt-0.14.13-cp311-abi3-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:94702b2b1eddeb66516173e8167314d4a9e25fdb6617447e433c39af23f16ef1", size = 1327372, upload-time = "2026-11-02T11:08:41.659Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/d1/818523ddbd92a5a07bc7e3eb240ff7841dbea02ac49d1f2cd8a74c972b47/pycrdt-0.14.13-cp311-abi3-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:7b35689b9eca4b3eddb543e3e12ae2a9b28095628f422012188dd5fa9b45e745", size = 1171088, upload-time = "2026-11-02T11:08:43.146Z" },
+    { url = "https://files.pythonhosted.org/packages/bc/9a/2d2d6bba438097b6e5874f6d354c3c12823facdeac9a56a786c594ef464e/pycrdt-0.14.13-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:1a41d886d8e9e273f97028010daebaaffa04e630c2118b257bcc617cec3b9ac3", size = 1121579, upload-time = "2026-11-02T11:08:44.696Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/b3/e7738c09c8c5f4e4aef866d5bb2f508e107297c6acad646fc5dc0e7b25ac/pycrdt-0.14.13-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:f1f51106bbd41a9a79d23a452d5df6b1664658c4c2afaf0b023df569b93696c0", size = 1286076, upload-time = "2026-11-02T11:08:46.456Z" },
+    { url = "https://files.pythonhosted.org/packages/ac/84/3df25dc2d4f5a6e4465aff9a3851e28cc91c063bdce4cf626f1ac66b0a7a/pycrdt-0.14.13-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:9722f5c635cc3d49b28481d06216af2efed3983ea5906b54c34cad1699c63f98", size = 1349284, upload-time = "2026-11-02T11:08:48.058Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/59/e921a856ceb495170a2162850289d26eb2066ab317a28f25dda6c3708bbb/pycrdt-0.14.13-cp311-abi3-win_amd64.whl", hash = "sha256:96aa74a467d605b749d78311effeac6393aa37d29d8fb932def0551f7e55c21e", size = 922348, upload-time = "2026-11-02T11:08:49.526Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/43/2cbdb073a1b21dd76aa34a16aa32fc8eec3f35cce9722d6a192efee93d86/pycrdt-0.14.13-pp311-pypy311_pp73-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl", hash = "sha256:e9f1f1c8fec3c8fd48505c705b85cac0bacb00092a01aba6304bea558bc456bc", size = 2015340, upload-time = "2026-11-02T11:08:50.947Z" },
+    { url = "https://files.pythonhosted.org/packages/57/b2/37c0765b016d38b4b19b1ef6943f87d389ce77fae0957d47dcf68f06e0d4/pycrdt-0.14.13-pp311-pypy311_pp73-manylinux2014_aarch64.manylinux_2_17_aarch64.whl", hash = "sha256:10d31a069ba564b3813fece013e9428f4651a79bfb97521da8f626dd899fbe5d", size = 1108416, upload-time = "2026-11-02T11:08:52.65Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/fe/933fb5f47b18f46a3a36968de69fe9766e2c99587618c071a3523884c0f6/pycrdt-0.14.13-pp311-pypy311_pp73-manylinux2014_ppc64le.manylinux_2_17_ppc64le.whl", hash = "sha256:cf3b8dad54b10966154f034fa445e2f76dcd9d35ba9da95a85de70b6c0f3dfcd", size = 1326661, upload-time = "2026-11-02T11:08:54.424Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/4f/9eb8338a8037bfcf43262d73c08d0349e41febe8c5e3017f7681cad3c05d/pycrdt-0.14.13-pp311-pypy311_pp73-manylinux2014_s390x.manylinux_2_17_s390x.whl", hash = "sha256:0c3026c1ad9f8656ae57d7a70bc160d977dc722ea507b3d1d52af714cc372dd9", size = 1173289, upload-time = "2026-11-02T11:08:55.795Z" },
+    { url = "https://files.pythonhosted.org/packages/bf/9b/00a70ffaf7db12e8d995b9f6289e8dc5be8d25bce1622d198aa584a3a607/pycrdt-0.14.13-pp311-pypy311_pp73-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:5c277d61b6335e7e826a7d1fc3871e9a7e92c24a0b5e9eaeb22696fec1ce8276", size = 1118240, upload-time = "2026-11-02T11:08:57.336Z" },
 ]
 
 [[package]]
@@ -2263,4 +2378,13 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/d8/cb/a5abcc2891249f393827c650c6296660ce40374ac22d99ab9aea41f9d2a2/websocket_client-1.9.2.tar.gz", hash = "sha256:0fcb57545848be86992e128218fd96dd87a6769ffdb1a968dff79632b85604d0", size = 84110, upload-time = "2026-08-31T14:08:40.964Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/d5/d2/cc4dc1271e464942db7ee278baae2daa99ee77cb2af744025c04da585a3e/websocket_client-1.9.2-py3-none-any.whl", hash = "sha256:e1a673830a9c7bfa47b1cd3d5e4178f4c9651d80a4eab02c9c23a1c3ec6250ce", size = 95786, upload-time = "2026-08-31T14:08:39.899Z" },
+]
+
+[[package]]
+name = "zipp"
+version = "4.1.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/18/05/ba1458dee0ac485b2a01071c1b88f5199fe878a485df482e10e1ef2205cc/zipp-4.1.2.tar.gz", hash = "sha256:cf474b90b07ea932637e17c6b9479de2b2882900b0d311bdaf4f5c000a15a97f", size = 27864, upload-time = "2026-10-21T18:57:04.743Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b8/44/7bd2007260da11cccca29ba2d4c345f1287aa663db38ee7cefeabf6386a5/zipp-4.1.2-py3-none-any.whl", hash = "sha256:b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d", size = 10581, upload-time = "2026-10-21T18:57:03.79Z" },
 ]

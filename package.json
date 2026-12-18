@@ -54,13 +54,14 @@
         "watch:labextension": "jupyter-builder watch ."
     },
     "dependencies": {
+        "@jupyter-ai/agent-lite": "^0.22.0",
+        "@jupyter-ai/jupyternaut-lite": "^0.22.0",
         "@jupyterlab/application": "^4.7.0",
         "@jupyterlab/nbformat": "^4.7.0",
         "@jupyterlab/rendermime": "^4.7.0",
         "@jupyterlab/services": "^7.7.0",
         "@jupyterlab/translation": "^4.7.0",
-        "@jupyterlite/services": "^0.9.0",
-        "@jupyternaut/agent": "^0.20.1"
+        "@jupyterlite/services": "^0.9.0"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
@@ -77,7 +78,7 @@
         "eslint-config-prettier": "^10.2.0",
         "eslint-plugin-prettier": "^5.5.7",
         "globals": "^17.15.0",
-        "jupyter-chat-components": "^0.6.0",
+        "jupyter-chat-components": "^0.7.0",
         "npm-run-all2": "^9.1.0",
         "prettier": "^3.10.3",
         "rimraf": "^6.1.5",
@@ -103,15 +104,19 @@
         "extension": true,
         "outputDir": "jupyterlite_ai_kernels/labextension",
         "sharedPackages": {
+            "@jupyter-ai/agent-lite": {
+                "bundled": false,
+                "singleton": true
+            },
+            "@jupyter-ai/jupyternaut-lite": {
+                "bundled": false,
+                "singleton": true
+            },
             "@jupyterlab/rendermime": {
                 "bundled": false,
                 "singleton": true
             },
             "@jupyterlite/services": {
-                "bundled": false,
-                "singleton": true
-            },
-            "@jupyternaut/agent": {
                 "bundled": false,
                 "singleton": true
             },

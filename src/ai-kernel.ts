@@ -12,7 +12,7 @@ import {
 
 import { BaseKernel, type IKernel } from '@jupyterlite/services';
 
-import type { IAgentManager } from '@jupyternaut/agent';
+import type { IAgentManager } from '@jupyter-ai/jupyternaut-lite';
 
 import type { IToolCallsEntry } from 'jupyter-chat-components';
 

@@ -10,12 +10,13 @@ import { IRenderMimeRegistry } from '@jupyterlab/rendermime';
 
 import { IKernelSpecs } from '@jupyterlite/services';
 
+import { IAgentSettings, IToolRegistry } from '@jupyter-ai/agent-lite';
+
 import {
   IAISettingsModel,
   IAgentManagerFactory,
-  IProviderRegistry,
-  IToolRegistry
-} from '@jupyternaut/agent';
+  IProviderRegistry
+} from '@jupyter-ai/jupyternaut-lite';
 
 // Kernel specs must be registered at activation for the launcher to list them.
 // eslint-disable-next-line jupyter/prefer-lazy-imports
@@ -29,7 +30,12 @@ const aiKernelsPlugin: JupyterFrontEndPlugin<void> = {
   description: 'Registers one AI kernel per configured AI provider.',
   autoStart: true,
   requires: [IKernelSpecs, IAISettingsModel, IAgentManagerFactory],
-  optional: [IProviderRegistry, IToolRegistry, IRenderMimeRegistry],
+  optional: [
+    IProviderRegistry,
+    IToolRegistry,
+    IRenderMimeRegistry,
+    IAgentSettings
+  ],
   activate: (
     app: JupyterFrontEnd,
     kernelSpecs: IKernelSpecs,
@@ -37,7 +43,8 @@ const aiKernelsPlugin: JupyterFrontEndPlugin<void> = {
     agentManagerFactory: IAgentManagerFactory,
     providerRegistry: IProviderRegistry | null,
     toolRegistry: IToolRegistry | null,
-    renderMimeRegistry: IRenderMimeRegistry | null
+    renderMimeRegistry: IRenderMimeRegistry | null,
+    agentSettings: IAgentSettings | null
   ) => {
     new AIKernelManager({
       kernelSpecs,
@@ -45,7 +52,8 @@ const aiKernelsPlugin: JupyterFrontEndPlugin<void> = {
       agentManagerFactory,
       providerRegistry: providerRegistry ?? undefined,
       toolRegistry: toolRegistry ?? undefined,
-      renderMimeRegistry: renderMimeRegistry ?? undefined
+      renderMimeRegistry: renderMimeRegistry ?? undefined,
+      agentSettings: agentSettings ?? undefined
     });
   }
 };
