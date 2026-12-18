@@ -93,7 +93,7 @@ namespace Private {
       },
       metadata: {
         type: ['object', 'null'],
-        additionalProperties: true,
+        additionalProperties: {},
         description: 'Optional metadata for the MIME bundle'
       }
     },

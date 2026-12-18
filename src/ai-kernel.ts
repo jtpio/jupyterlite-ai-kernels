@@ -415,7 +415,6 @@ export class AIKernel extends BaseKernel {
     this.updateDisplayData(
       this._toolCallContent(context, 'failed', this._trans.__('Rejected'))
     );
-    this._toolContexts.delete(data.toolCallId);
   }
 
   /**

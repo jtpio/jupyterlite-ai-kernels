@@ -29,9 +29,6 @@ importers:
       '@jupyternaut/agent':
         specifier: ^0.20.1
         version: 0.20.1(@types/react@18.3.31)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      jupyter-chat-components:
-        specifier: ^0.6.0
-        version: 0.6.0(react@18.3.1)
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -75,6 +72,9 @@ importers:
       globals:
         specifier: ^17.13.0
         version: 17.13.0
+      jupyter-chat-components:
+        specifier: ^0.6.0
+        version: 0.6.0(react@18.3.1)
       npm-run-all2:
         specifier: ^9.0.3
         version: 9.0.3
