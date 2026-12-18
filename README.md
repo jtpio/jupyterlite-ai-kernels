@@ -9,7 +9,7 @@ https://github.com/user-attachments/assets/ee5bc8b1-c0bd-4603-b2f4-a98db350d217
 
 ## Requirements
 
-- JupyterLite >= 0.8.0
+- JupyterLite >= 0.9.0
 - `jupyterlite-ai` >= 0.20.1
 
 ## Install
